@@ -10,6 +10,4 @@
 <script async src=”...”></script>
 ```
 
- 
-
 * Serve static assets with an efficient cache policy, for more details about best practices for cache control visit this [link](https://medium.com/pixelpoint/best-practices-for-cache-control-settings-for-your-website-ff262b38c5a2)
