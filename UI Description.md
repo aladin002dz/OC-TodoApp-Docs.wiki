@@ -1,5 +1,3 @@
-# UI Description
-
 ![UI Description](./images/ui-description.png)
 
 ## Legend
