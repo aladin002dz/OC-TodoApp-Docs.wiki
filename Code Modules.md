@@ -43,6 +43,8 @@ This module is used by the View to bclassld the interface in html.
 <br>
 <br>
 <br>
+<br>
+<br>
   
 5.“*view.js*”  
 <img align="right" src="./images/class-view.png"/> 
