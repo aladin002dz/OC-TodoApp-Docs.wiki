@@ -6,7 +6,7 @@ Main Application module
   
 2.“*store.js*”  
 The *database management system* of the app, using the browser local storage.  
-![Class Diagram store.js](./images/class-store.png)  
+![Class Diagram store.js >](./images/class-store.png)  
 
 <img style="float: right;" src="./images/class-store.png"/>  
   
