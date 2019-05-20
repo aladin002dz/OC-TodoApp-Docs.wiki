@@ -1,6 +1,5 @@
 # Table of Content
-![Logo Todo](./images/logo-todo.png)  
-<img align="center" width="70" height="70" src="./images/logo-todo.png">  
+![Logo Todo](./images/logo-todo.png){:height="70px" width="70px" align="center"}  
 [Home](./Home)  
 [UI Description](./UI%20Description)  
 [Code Modules](./Code%20Modules)  
