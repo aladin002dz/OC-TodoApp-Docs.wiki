@@ -56,6 +56,10 @@ The View in the app MVC, it is responsible of the visible part of the app, displ
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
   
 6.“*helper.js*”  
 <img align="right" src="./images/class-helper.png"/> 
