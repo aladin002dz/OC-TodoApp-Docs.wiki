@@ -1,6 +1,6 @@
 # Table of Content
   
-![Logo Todo](./images/logo-todo.png){text-align: center;}  
+![Logo Todo](./images/logo-todo.png){.center}
   
 [Home](./Home)  
 [UI Description](./UI%20Description)  
