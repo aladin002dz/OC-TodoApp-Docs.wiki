@@ -69,6 +69,10 @@ This module is a library of methods used globally by the other app modules.
 <br>
 <br>
 <br> 
+<br>
+<br>
+<br>
+<br> 
    
   
 7.“*controller.js*”  
