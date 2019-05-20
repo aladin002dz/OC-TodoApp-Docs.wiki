@@ -14,6 +14,6 @@ To-do app is a great tool for tasks and time management, the app offers a clean 
 
 ## Quick navigation
 
-| **[UI Description](UI%20Description)**     | **[Code Modules](Code%20Modules)**     | **[Testing](Testing)**           | **[Performance  Recommendations](Performance%20Recommendations)**           |
+| **[UI Description](UI%20Description)**     | **[Code Modules](Code%20Modules)**     | **[Testing](Testing)**           | **[Performance <br> Recommendations](Performance%20Recommendations)**           |
 |-------------------------------------|-------------------------------|-----------------------------------|---------------------------------------------|
-| [![icon-interface](./images/incon-interface.png)](UI%20Description) | [![icon-module](./images/icon-modules.png)](Code%20Modules) | [![icon-testing](./images/icon-testing.png)](Testing) | [![icon-performance](./images/icon-performance.png)](Performance%20Recommendations) |
+| [![icon-interface](./images/icon-interface.png)](UI%20Description) | [![icon-module](./images/icon-modules.png)](Code%20Modules) | [![icon-testing](./images/icon-testing.png)](Testing) | [![icon-performance](./images/icon-performance.png)](Performance%20Recommendations) |
