@@ -26,11 +26,19 @@ The *Model* in the app MVC, it is a dynamic data structure and works as intermed
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
   
 4.“*template.js*” 
 <img align="right" src="./images/class-template.png"/>  
 This module is used by the View to bclassld the interface in html.  
  
+<br>
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -44,6 +52,10 @@ The View in the app MVC, it is responsible of the visible part of the app, displ
 <br>
 <br>
 <br> 
+<br>
+<br>
+<br>
+<br>
   
 6.“*helper.js*”  
 <img align="right" src="./images/class-helper.png"/> 
