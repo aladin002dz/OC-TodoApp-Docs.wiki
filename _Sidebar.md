@@ -1,5 +1,6 @@
 # Table of Content
-| ![Logo Todo](./images/logo-todo.png) |  
+
+<center><img src='./images/logo-todo.png'></center>
 [Home](./Home)  
 [UI Description](./UI%20Description)  
 [Code Modules](./Code%20Modules)  
