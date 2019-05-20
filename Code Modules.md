@@ -1,8 +1,13 @@
 The application is built following the MVC (Model-View-Controller) architecture, which is a pattern that organizes the code into three interconnected parts, making the project more readable, maintainable and robust. Below the list of the application modules with their classes diagrams:  
   
 1.“*app.js*”  
+<img align="right" src="./images/class-app.png"/>  
 Main Application module  
-![Class Diagram app.js](./images/class-app.png)  
+  
+<br>
+<br>
+<br>
+<br>
   
 2.“*store.js*”  
 <img align="right" src="./images/class-store.png"/>  
@@ -14,21 +19,42 @@ The *database management system* of the app, using the browser local storage.
 <br>
 
 3.“*model.js*”  
+<img align="right" src="./images/class-model.png"/>  
 The *Model* in the app MVC, it is a dynamic data structure and works as intermediate between the logic and the storage.  
-![Class Diagram model.js](./images/class-model.png)  
+
+<br>
+<br>
+<br>
+<br>
   
-4.“*template.js*”  
+4.“*template.js*” 
+<img align="right" src="./images/class-template.png"/>  
 This module is used by the View to bclassld the interface in html.  
-![Class Diagram template.js](./images/class-template.png)  
+ 
+<br>
+<br>
+<br>
+<br>
   
 5.“*view.js*”  
+<img align="right" src="./images/class-view.png"/> 
 The View in the app MVC, it is responsible of the visible part of the app, displaying data and getting user interactions.  
-![Class Diagram view.js](./images/class-view.png)  
+ 
+<br>
+<br>
+<br>
+<br> 
   
 6.“*helper.js*”  
+<img align="right" src="./images/class-helper.png"/> 
 This module is a library of methods used globally by the other app modules.  
-![Class Diagram helper.js](./images/class-helper.png)  
+ 
+<br>
+<br>
+<br>
+<br> 
+   
   
 7.“*controller.js*”  
+<img align="right" src="./images/class-controller.png"/> 
 The Controller in the app MVC, it holds the logic of the app, handling user input transferring commands to the model and the view.  
-![Class Diagram controller.js](./images/class-controller.png)  
