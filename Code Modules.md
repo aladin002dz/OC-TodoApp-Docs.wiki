@@ -6,13 +6,13 @@ Main Application module
   
 <br>
 <br>
-<br>
-<br>
   
 2.“*store.js*”  
 <img align="right" src="./images/class-store.png"/>  
 The *database management system* of the app, using the browser local storage.  
   
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -30,7 +30,9 @@ The *Model* in the app MVC, it is a dynamic data structure and works as intermed
 <br>
 <br>
 <br>
-  
+<br>
+<br>
+ 
 4.“*template.js*” 
 <img align="right" src="./images/class-template.png"/>  
 This module is used by the View to bclassld the interface in html.  
