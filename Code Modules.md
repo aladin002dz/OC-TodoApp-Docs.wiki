@@ -8,10 +8,10 @@ Main Application module
 <img align="right" src="./images/class-store.png"/>  
 The *database management system* of the app, using the browser local storage.  
   
-    
-
-
-    
+  
+  
+  
+  
 3.“*model.js*”  
 The *Model* in the app MVC, it is a dynamic data structure and works as intermediate between the logic and the storage.  
 ![Class Diagram model.js](./images/class-model.png)  
