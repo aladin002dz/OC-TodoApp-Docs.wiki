@@ -1,3 +1,7 @@
+# OC Todo App
+
+Welcome to the **Technical Documentation** of **OC-Todo-App**  
+
 ## Summary
 
 To-do app is a great tool for tasks and time management, the app offers a clean user interface with a smooth user experience, through an optimized and robust code.
