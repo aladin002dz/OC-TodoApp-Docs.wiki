@@ -13,7 +13,7 @@
     * [template.js](Code%20Modules#template.js)  
     * [view.js](Code%20Modules#view.js)  
     * [helper.js](Code%20Modules#helper.js)  
-    * [controller.js](Code%20Modules#controller.js)  
+    * [controller.js](Code%20Modules#controller)  
   
   * [Testing](Testing)  
   * [Performance Recommendations](Performance%20Recommendations)  

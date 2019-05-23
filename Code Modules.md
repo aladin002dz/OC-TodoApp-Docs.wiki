@@ -87,7 +87,7 @@ This module is a library of methods used globally by the other app modules.
 <br> 
    
   
-## controller.js
-  
+## <a name="controller"></a>controller.js
+
 <img align="right" src="./images/class-controller.png"/> 
 The Controller in the app MVC, it holds the logic of the app, handling user input transferring commands to the model and the view.  
