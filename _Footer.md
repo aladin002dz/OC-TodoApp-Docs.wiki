@@ -1,2 +1,2 @@
-**Connect with me**  
-[Website](http://techblog.netflix.com) |  [facebook @NetflixOSS](https://twitter.com/#!/NetflixOSS) | [linkedin @NetflixOSS](https://twitter.com/#!/NetflixOSS) | [Twitter @aladin002dz](https://twitter.com/#!/HystrixOSS) |
+**Connect with the author**  
+[Website](https://aladindev.com/) |  [facebook](https://web.facebook.com/mahfoudh.arous) | [linkedin](https://www.linkedin.com/in/mahfoudh-arous/) | [Twitter @aladin002dz](https://twitter.com/aladin02dz) |
