@@ -2,11 +2,18 @@
     <img src="./images/logo-todo.png" width="100"  height="100"/>
 </p> 
   
-<h1>Table of Content</h1>
-  
+# Table of Content
   
 * [Home](Home)  
 * [UI Description](UI%20Description)  
 * [Code Modules](Code%20Modules)  
+ *app.js  
+ *store.js
+ *model.js
+ *template.js
+ *view.js
+ *helper.js
+ *controller.js
+  
 * [Testing](Testing)  
 * [Performance Recommendations](Performance%20Recommendations)  
