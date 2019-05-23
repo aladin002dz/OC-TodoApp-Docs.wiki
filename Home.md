@@ -27,4 +27,4 @@ To-do app is a great tool for tasks and time management, the app offers a clean 
 
 ## Download PDF
 
-[PDF Format](TechnicalDocumentation.pdf)
+**[PDF Format](TechnicalDocumentation.pdf)**
