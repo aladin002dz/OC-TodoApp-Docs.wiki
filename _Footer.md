@@ -1,2 +1,2 @@
 **Connect with the author**  
-[website](https://aladindev.com/) |  [facebook](https://web.facebook.com/mahfoudh.arous) | [linkedin](https://www.linkedin.com/in/mahfoudh-arous/) | [Twitter @aladin002dz](https://twitter.com/aladin02dz) |
+[website](https://aladindev.com/) |  [facebook](https://web.facebook.com/mahfoudh.arous) | [linkedin](https://www.linkedin.com/in/mahfoudh-arous/) | [twitter](https://twitter.com/aladin02dz) |
