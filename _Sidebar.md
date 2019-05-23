@@ -9,11 +9,11 @@
   * [Code Modules](Code%20Modules)
     * app.js
     * store.js  
-    *model.js  
-    *template.js  
-    *view.js  
-    *helper.js  
-    *controller.js  
+    * model.js  
+    * template.js  
+    * view.js  
+    * helper.js  
+    * controller.js  
   
   * [Testing](Testing)  
   * [Performance Recommendations](Performance%20Recommendations)  
