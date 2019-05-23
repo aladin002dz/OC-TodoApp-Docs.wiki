@@ -7,13 +7,13 @@
 * [Home](Home)  
 * [UI Description](UI%20Description)  
 * [Code Modules](Code%20Modules)  
-    *app.js  
-    *store.js  
-    *model.js  
-    *template.js  
-    *view.js  
-    *helper.js  
-    *controller.js  
+  *app.js  
+  *store.js  
+  *model.js  
+  *template.js  
+  *view.js  
+  *helper.js  
+  *controller.js  
   
 * [Testing](Testing)  
 * [Performance Recommendations](Performance%20Recommendations)  
