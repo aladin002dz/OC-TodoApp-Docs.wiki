@@ -1,6 +1,6 @@
 The application is built following the MVC (Model-View-Controller) architecture, which is a pattern that organizes the code into three interconnected parts, making the project more readable, maintainable and robust. Below the list of the application modules with their classes diagrams:  
   
-## app.js
+## <a name="app"></a>app.js
 
 <img align="right" src="./images/class-app.png"/>  
 Main Application module  
@@ -8,7 +8,7 @@ Main Application module
 <br>
 <br>
   
-## store.js
+## <a name="store"></a>store.js
 
 <img align="right" src="./images/class-store.png"/>  
 The *database management system* of the app, using the browser local storage.  
@@ -20,7 +20,7 @@ The *database management system* of the app, using the browser local storage.
 <br>
 <br>
 
-## model.js
+## <a name="model"></a>model.js
 
 <img align="right" src="./images/class-model.png"/>  
 The *Model* in the app MVC, it is a dynamic data structure and works as intermediate between the logic and the storage.  
@@ -36,7 +36,7 @@ The *Model* in the app MVC, it is a dynamic data structure and works as intermed
 <br>
 <br>
  
-## template.js
+## <a name="template"></a>template.js
 
 <img align="right" src="./images/class-template.png"/>  
 This module is used by the View to bclassld the interface in html.  
@@ -52,7 +52,7 @@ This module is used by the View to bclassld the interface in html.
 <br>
 <br>
   
-## view.js
+## <a name="view"></a>view.js
 
 <img align="right" src="./images/class-view.png"/> 
 The View in the app MVC, it is responsible of the visible part of the app, displaying data and getting user interactions.  
@@ -72,7 +72,7 @@ The View in the app MVC, it is responsible of the visible part of the app, displ
 <br>
 <br>
   
-## helper.js
+## <a name="helper"></a>helper.js
 
 <img align="right" src="./images/class-helper.png"/> 
 This module is a library of methods used globally by the other app modules.  
