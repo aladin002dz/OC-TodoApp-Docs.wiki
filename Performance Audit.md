@@ -1,4 +1,4 @@
-Diagnostics of “http://todolistme.net/” performance:
+Diagnostics of “http://todolistme.net/” performance[[1](#1)]:
   
 
 ## Auditing Score: 48%  
@@ -8,7 +8,7 @@ Diagnostics of “http://todolistme.net/” performance:
 ## Summary of Performance analysis
 
 ![Testing](./images/performance-performance.png)  
-**Note**: **Idle** - This entails work that is done in the background, especially work that is not needed at load[[1](#1)].  
+**Note**: **Idle** - This entails work that is done in the background, especially work that is not needed at load[[2](#2)].  
   
 ## Network use analysis
 
@@ -21,4 +21,5 @@ Diagnostics of “http://todolistme.net/” performance:
 -	Scripting is taking the most part of loading process.  
   
 References:  
-[<a name="1">1]:   https://www.afasterweb.com/2015/10/10/the-rail-performance-model/
+[<a name="1">1]: The audit is accomplished with the **Chrome DevTools** 3 tabs: ****Audit**, **Performance** and **Network**.  
+[<a name="2">2]: https://www.afasterweb.com/2015/10/10/the-rail-performance-model/
