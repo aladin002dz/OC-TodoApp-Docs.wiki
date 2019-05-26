@@ -20,5 +20,5 @@ Diagnostics of “http://todolistme.net/” performance:
 -	The 2nd file in the largest size resources is the image file “texture.png, shown by the “network use analysis”.  
 -	Scripting is taking the most part of loading process.  
   
-References:
+References:  
 [^1]:   https://www.afasterweb.com/2015/10/10/the-rail-performance-model/
