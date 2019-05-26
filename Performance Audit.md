@@ -21,5 +21,5 @@ Diagnostics of “http://todolistme.net/” performance[[1](#1)]:
 -	Scripting is taking the most part of loading process.  
   
 References:  
-[<a name="1">1]: The audit is accomplished with the **Chrome DevTools** 3 tabs: ****Audit**, **Performance** and **Network**.  
+[<a name="1">1]: The audit is accomplished with the **Chrome DevTools** 3 tabs: **Audit**, **Performance** and **Network**.  
 [<a name="2">2]: https://www.afasterweb.com/2015/10/10/the-rail-performance-model/
