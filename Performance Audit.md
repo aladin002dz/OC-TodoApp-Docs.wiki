@@ -8,7 +8,7 @@ Diagnostics of “http://todolistme.net/” performance:
 ## Summary of Performance analysis
 
 ![Testing](./images/performance-performance.png)  
-**Note**: **Idle** - This entails work that is done in the background, especially work that is not needed at load[[1](#1).  
+**Note**: **Idle** - This entails work that is done in the background, especially work that is not needed at load[[1](#1)].  
   
 ## Network use analysis
 
