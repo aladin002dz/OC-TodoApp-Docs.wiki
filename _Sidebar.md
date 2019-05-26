@@ -16,4 +16,5 @@
     * [controller.js](Code%20Modules#controller)  
   
   * [Testing](Testing)  
+  * [Performance Audit](Performance%20Audit)  
   * [Performance Recommendations](Performance%20Recommendations)  
