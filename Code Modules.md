@@ -1,6 +1,6 @@
 The application is built following the MVC (Model-View-Controller) architecture, which is a pattern that organizes the code into three interconnected parts, making the project more readable, maintainable and robust. Below the list of the application modules with their classes diagrams:  
   
-## <a name="app"></a>[app.js](Module%20appjs)
+## <a name="app"></a>[app.js](Module%20app.js)
 
 <img align="right" src="./images/class-app.png"/>  
 Main Application module  
@@ -8,7 +8,7 @@ Main Application module
 <br>
 <br>
   
-## <a name="store"></a>[store.js](Module%20storejs)
+## <a name="store"></a>[store.js](Module%20store.js)
 
 <img align="right" src="./images/class-store.png"/>  
 The *database management system* of the app, using the browser local storage.  
@@ -52,7 +52,7 @@ This module is used by the View to bclassld the interface in html.
 <br>
 <br>
   
-## <a name="view"></a>[view.js](Module%20viewjs)
+## <a name="view"></a>[view.js](Module%20view.js)
 
 <img align="right" src="./images/class-view.png"/> 
 The View in the app MVC, it is responsible of the visible part of the app, displaying data and getting user interactions.  
@@ -72,7 +72,7 @@ The View in the app MVC, it is responsible of the visible part of the app, displ
 <br>
 <br>
   
-## <a name="helper"></a>[helper.js](Module%20helperjs)
+## <a name="helper"></a>[helper.js](Module%20helper.js)
 
 <img align="right" src="./images/class-helper.png"/> 
 This module is a library of methods used globally by the other app modules.  
@@ -87,7 +87,7 @@ This module is a library of methods used globally by the other app modules.
 <br> 
    
   
-## <a name="controller"></a>[controller.js](Module%20controllerjs)
+## <a name="controller"></a>[controller.js](Module%20controller.js)
 
 <img align="right" src="./images/class-controller.png"/> 
 The Controller in the app MVC, it holds the logic of the app, handling user input transferring commands to the model and the view.  
