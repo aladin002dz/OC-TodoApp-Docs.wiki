@@ -1,6 +1,6 @@
 The application is built following the MVC (Model-View-Controller) architecture, which is a pattern that organizes the code into three interconnected parts, making the project more readable, maintainable and robust. Below the list of the application modules with their classes diagrams:  
   
-## <a name="app"></a>[app.js](./modules-doc/appjs)
+## <a name="app"></a>[app.js](modules-doc/appjs)
 
 <img align="right" src="./images/class-app.png"/>  
 Main Application module  
@@ -8,7 +8,7 @@ Main Application module
 <br>
 <br>
   
-## <a name="store"></a>[store.js](./modules-doc/storejs)
+## <a name="store"></a>[store.js](modules-doc/storejs)
 
 <img align="right" src="./images/class-store.png"/>  
 The *database management system* of the app, using the browser local storage.  
