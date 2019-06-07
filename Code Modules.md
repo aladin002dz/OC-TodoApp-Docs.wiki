@@ -8,7 +8,7 @@ Main Application module
 <br>
 <br>
   
-## <a name="store"></a>store.js
+## <a name="store"></a>[store.js](./modules-doc/storejs)
 
 <img align="right" src="./images/class-store.png"/>  
 The *database management system* of the app, using the browser local storage.  
