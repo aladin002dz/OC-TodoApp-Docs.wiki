@@ -20,7 +20,7 @@ The *database management system* of the app, using the browser local storage.
 <br>
 <br>
 
-## <a name="model"></a>[model.js](Module%20modeljs.md)
+## <a name="model"></a>[model.js](Module%20model.js.md)
 
 <img align="right" src="./images/class-model.png"/>  
 The *Model* in the app MVC, it is a dynamic data structure and works as intermediate between the logic and the storage.  
@@ -36,7 +36,7 @@ The *Model* in the app MVC, it is a dynamic data structure and works as intermed
 <br>
 <br>
  
-## <a name="template"></a>[template.js](Module%20templatejs.md)
+## <a name="template"></a>[template.js](Module%20template.js.md)
 
 <img align="right" src="./images/class-template.png"/>  
 This module is used by the View to bclassld the interface in html.  
