@@ -20,7 +20,7 @@ The *database management system* of the app, using the browser local storage.
 <br>
 <br>
 
-## <a name="model"></a>[model.js](Module%20modeljs)
+## <a name="model"></a>[model.js](Module%20modeljs.md)
 
 <img align="right" src="./images/class-model.png"/>  
 The *Model* in the app MVC, it is a dynamic data structure and works as intermediate between the logic and the storage.  
@@ -36,7 +36,7 @@ The *Model* in the app MVC, it is a dynamic data structure and works as intermed
 <br>
 <br>
  
-## <a name="template"></a>[template.js](Module%20template.js)
+## <a name="template"></a>[template.js](Module%20templatejs.md)
 
 <img align="right" src="./images/class-template.png"/>  
 This module is used by the View to bclassld the interface in html.  
@@ -52,7 +52,7 @@ This module is used by the View to bclassld the interface in html.
 <br>
 <br>
   
-## <a name="view"></a>[view.js](Module%20viewjs)
+## <a name="view"></a>[view.js](Module%20viewjs.md)
 
 <img align="right" src="./images/class-view.png"/> 
 The View in the app MVC, it is responsible of the visible part of the app, displaying data and getting user interactions.  
@@ -72,7 +72,7 @@ The View in the app MVC, it is responsible of the visible part of the app, displ
 <br>
 <br>
   
-## <a name="helper"></a>[helper.js](Module%20helperjs)
+## <a name="helper"></a>[helper.js](Module%20helperjs.md)
 
 <img align="right" src="./images/class-helper.png"/> 
 This module is a library of methods used globally by the other app modules.  
@@ -87,7 +87,7 @@ This module is a library of methods used globally by the other app modules.
 <br> 
    
   
-## <a name="controller"></a>[controller.js](Module%20controllerjs)
+## <a name="controller"></a>[controller.js](Module%20controllerjs.md)
 
 <img align="right" src="./images/class-controller.png"/> 
 The Controller in the app MVC, it holds the logic of the app, handling user input transferring commands to the model and the view.  
