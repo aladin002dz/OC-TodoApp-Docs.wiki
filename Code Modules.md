@@ -8,7 +8,7 @@ Main Application module
 <br>
 <br>
   
-## <a name="store"></a>[store.js](Module%20storejs.md)
+## <a name="store"></a>[store.js](Module%20storejs)
 
 <img align="right" src="./images/class-store.png"/>  
 The *database management system* of the app, using the browser local storage.  
@@ -20,7 +20,7 @@ The *database management system* of the app, using the browser local storage.
 <br>
 <br>
 
-## <a name="model"></a>[model.js](Module%20model.js.md)
+## <a name="model"></a>[model.js](Module%20model.js)
 
 <img align="right" src="./images/class-model.png"/>  
 The *Model* in the app MVC, it is a dynamic data structure and works as intermediate between the logic and the storage.  
@@ -36,7 +36,7 @@ The *Model* in the app MVC, it is a dynamic data structure and works as intermed
 <br>
 <br>
  
-## <a name="template"></a>[template.js](Module%20template.js.md)
+## <a name="template"></a>[template.js](Module%20template.js)
 
 <img align="right" src="./images/class-template.png"/>  
 This module is used by the View to bclassld the interface in html.  
@@ -52,7 +52,7 @@ This module is used by the View to bclassld the interface in html.
 <br>
 <br>
   
-## <a name="view"></a>[view.js](Module%20viewjs.md)
+## <a name="view"></a>[view.js](Module%20viewjs)
 
 <img align="right" src="./images/class-view.png"/> 
 The View in the app MVC, it is responsible of the visible part of the app, displaying data and getting user interactions.  
@@ -72,7 +72,7 @@ The View in the app MVC, it is responsible of the visible part of the app, displ
 <br>
 <br>
   
-## <a name="helper"></a>[helper.js](Module%20helperjs.md)
+## <a name="helper"></a>[helper.js](Module%20helperjs)
 
 <img align="right" src="./images/class-helper.png"/> 
 This module is a library of methods used globally by the other app modules.  
@@ -87,7 +87,7 @@ This module is a library of methods used globally by the other app modules.
 <br> 
    
   
-## <a name="controller"></a>[controller.js](Module%20controllerjs.md)
+## <a name="controller"></a>[controller.js](Module%20controllerjs)
 
 <img align="right" src="./images/class-controller.png"/> 
 The Controller in the app MVC, it holds the logic of the app, handling user input transferring commands to the model and the view.  
