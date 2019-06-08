@@ -6,23 +6,23 @@
 - window.$delegate
 - window.$parent
 
-### window.qs
+## window.qs
 
 Get element(s) by CSS selector.
 
-### window.qsa
+## window.qsa
 
 Get all element(s) by CSS selector.
 
-### window.$on
+## window.$on
 
 addEventListener wrapper.
 
-### window.$delegate
+## window.$delegate
 
 Attach a handler to event for all elements that match the selector, now or in the future, based on a root element.
 
-### window.$parent
+## window.$parent
 
 Find the element's parent with the given tag name:
 
